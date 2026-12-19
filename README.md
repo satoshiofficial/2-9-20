@@ -6,19 +6,19 @@
 
     - Helps w/ wordprocessing
 
-"2•9•20" essay/white paper
+2•9•20 essay/white paper
 
-- post 8 February 2020 personal narrative, technical essay on:
+- post 8 February 2020 technical essay on:
 
    - How a new-ish, technically quoteunquote fringe tech can come about during times of uncertainty
 
        - RodBeck Method creation, 'process'
 
-           - Real-time Operations Data for Blockchain Entity-based Covid-19 Knowledgebases/Kmapping
+           - Real-time Operations Data for Blockchain Entity-based COVID-19 Knowledgebases/Kmapping
 
            - a proprietary cloud-based, multi-domain, multi-CNN evolutionary Al/ML solution for ER staff and frontline workers
 
-           - 5 (more if needbe; highly scalable) different Convolutional Neural Networks with (again, as many as needed) AutoML-type addons for each; with each acting as a quoteunquote layer within the overall design, constantly inputing training/public data and feedforwarding this info right back into the beginning of the given layer's initial process: creating a combinatory-like approach which picks the best/winner out of each of the 5 layers' best [attimeof] result(s), only to continue the process constantly & with terabytes & verylarge numbers of VMs with varying O/S and spec(s) with Docker(s) and virtual/live variation(s) of operating environments and with (to example) Junyper notebooks and prorietary TensorFlow usage(s)/complement(s) — terabytes going into all of this and more & also power/processor hourly usage into the $100s-$10,000s being required for its operation and 24/7 uptime
+           - 5 (more if needbe; highly scalable) different Convolutional Neural Networks with (again, as many as needed) AutoML-type addons for each; with each acting as a quoteunquote layer within the overall design, constantly inputing training/public data and feedforwarding this info right back into the beginning of the given layer's initial process: creating a combinatory-like approach which picks the best/winner out of each of the 5 layers' best [at time of] result(s), only to continue the process constantly & with terabytes & verylarge numbers of VMs with varying O/S and spec(s) with Docker(s) and virtual/live variation(s) of operating environments and with (to example) Junyper notebooks and prorietary TensorFlow usage(s)/complement(s) — terabytes going into all of this and more & also power/processor hourly usage into the $100s-$10,000s being required for its operation and 24/7 uptime
 
                - IBM 'Stack' + Hyperledger (local, highly-proprietary)
 
